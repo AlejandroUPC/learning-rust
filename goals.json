@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "AlejandroUPC/learning-rust",
-  "updated_at": "2026-12-03T13:55:18Z",
+  "updated_at": "2026-12-03T14:07:49Z",
   "goals": [
     {
       "id": "rust-book-chapters-1-5",
@@ -10,16 +10,16 @@
       "category": "learning",
       "status": "active",
       "target_date": null,
-      "created_at": "2026-12-03T13:55:18Z",
-      "updated_at": "2026-12-03T13:55:18Z",
+      "created_at": "2026-11-25T12:00:00Z",
+      "updated_at": "2026-12-03T14:07:49Z",
       "steps": [
         {
           "id": "ch01-getting-started",
           "title": "Run the hello-world and Cargo examples in resources/the-rust-book/ch01-getting-started",
-          "status": "todo",
+          "status": "done",
           "weight": 1,
           "due_date": null,
-          "completed_at": null
+          "completed_at": "2026-11-29T12:00:00Z"
         },
         {
           "id": "ch02-guessing-game",
@@ -54,7 +54,161 @@
           "completed_at": null
         }
       ],
-      "activity": []
+      "activity": [
+        {
+          "id": "book-demo-1",
+          "date": "2026-11-25",
+          "kind": "progress",
+          "note": "[DEMO] Started the book and ran the first hello-world example."
+        },
+        {
+          "id": "book-demo-2",
+          "date": "2026-11-27",
+          "kind": "progress",
+          "note": "[DEMO] Read through chapter 1 and set up the Cargo example."
+        },
+        {
+          "id": "book-demo-3",
+          "date": "2026-11-29",
+          "kind": "step_completed",
+          "note": "[DEMO] Completed the chapter 1 setup milestone.",
+          "step_id": "ch01-getting-started"
+        },
+        {
+          "id": "book-demo-4",
+          "date": "2026-12-01",
+          "kind": "progress",
+          "note": "[DEMO] Started the guessing-game chapter."
+        }
+      ]
+    },
+    {
+      "id": "rustlings-fundamentals",
+      "title": "Practice Rust with Rustlings",
+      "why": "Build fluency with the exercise workspace and its checked-in examples.",
+      "category": "learning",
+      "status": "active",
+      "target_date": null,
+      "created_at": "2026-11-26T12:00:00Z",
+      "updated_at": "2026-12-03T14:07:49Z",
+      "steps": [
+        {
+          "id": "run-rustlings",
+          "title": "Run the Rustlings workspace in resources/rustlings",
+          "status": "done",
+          "weight": 1,
+          "due_date": null,
+          "completed_at": "2026-11-28T12:00:00Z"
+        },
+        {
+          "id": "intro-exercises",
+          "title": "Finish the starter exercises in resources/rustlings/exercises/00_intro",
+          "status": "done",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": "2026-12-01T12:00:00Z"
+        },
+        {
+          "id": "review-solutions",
+          "title": "Work through the variables, functions, and ownership solution folders",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "retry-exercises",
+          "title": "Retry the included exercises without checking the solutions",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        }
+      ],
+      "activity": [
+        {
+          "id": "rustlings-demo-1",
+          "date": "2026-11-26",
+          "kind": "progress",
+          "note": "[DEMO] Opened the Rustlings workspace and checked the exercise layout."
+        },
+        {
+          "id": "rustlings-demo-2",
+          "date": "2026-11-28",
+          "kind": "step_completed",
+          "note": "[DEMO] Ran the Rustlings workspace for the first time.",
+          "step_id": "run-rustlings"
+        },
+        {
+          "id": "rustlings-demo-3",
+          "date": "2026-12-01",
+          "kind": "step_completed",
+          "note": "[DEMO] Finished the starter intro exercises.",
+          "step_id": "intro-exercises"
+        },
+        {
+          "id": "rustlings-demo-4",
+          "date": "2026-12-02",
+          "kind": "progress",
+          "note": "[DEMO] Reviewed the variables and functions examples."
+        },
+        {
+          "id": "rustlings-demo-5",
+          "date": "2026-12-03",
+          "kind": "progress",
+          "note": "[DEMO] Revisited the intro exercises and wrote down one useful Rust concept."
+        }
+      ]
+    },
+    {
+      "id": "build-rust-cli",
+      "title": "Build a small Rust command-line project",
+      "why": "Apply the book and exercise work in a useful project under projects/.",
+      "category": "project",
+      "status": "active",
+      "target_date": null,
+      "created_at": "2026-11-30T12:00:00Z",
+      "updated_at": "2026-12-03T14:07:49Z",
+      "steps": [
+        {
+          "id": "choose-cli-idea",
+          "title": "Choose a small command-line tool that would be useful day to day",
+          "status": "todo",
+          "weight": 1,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "build-first-command",
+          "title": "Create a Cargo package in projects/ and implement its first command",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "tests-and-docs",
+          "title": "Add tests and write short usage instructions",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        }
+      ],
+      "activity": [
+        {
+          "id": "project-demo-1",
+          "date": "2026-12-02",
+          "kind": "progress",
+          "note": "[DEMO] Looked through the projects folder and listed a few possible tools."
+        },
+        {
+          "id": "project-demo-2",
+          "date": "2026-12-03",
+          "kind": "progress",
+          "note": "[DEMO] Sketched an initial command-line tool idea."
+        }
+      ]
     }
   ]
 }
