@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "repository": "AlejandroUPC/learning-rust",
-  "updated_at": "2026-12-03T14:07:49Z",
+  "updated_at": "2026-12-03T14:11:38Z",
   "goals": [
     {
       "id": "rust-book-chapters-1-5",
       "title": "Work through the first five chapters of The Rust Programming Language",
-      "why": "Build Rust foundations by completing the book chapters and their checked-in examples.",
+      "why": "Build Rust foundations with the book and its checked-in examples.",
       "category": "learning",
       "status": "active",
       "target_date": null,
       "created_at": "2026-11-25T12:00:00Z",
-      "updated_at": "2026-12-03T14:07:49Z",
+      "updated_at": "2026-12-03T14:11:38Z",
       "steps": [
         {
           "id": "ch01-getting-started",
-          "title": "Run the hello-world and Cargo examples in resources/the-rust-book/ch01-getting-started",
+          "title": "Chapter 1 · Getting started",
           "status": "done",
           "weight": 1,
           "due_date": null,
@@ -23,7 +23,7 @@
         },
         {
           "id": "ch02-guessing-game",
-          "title": "Build and run the guessing-game project in resources/the-rust-book/ch02-guessing-game",
+          "title": "Chapter 2 · Guessing game",
           "status": "todo",
           "weight": 2,
           "due_date": null,
@@ -31,7 +31,7 @@
         },
         {
           "id": "ch03-common-concepts",
-          "title": "Work through variables, functions, control flow, and common types in resources/the-rust-book/ch03-common-concepts",
+          "title": "Chapter 3 · Common concepts",
           "status": "todo",
           "weight": 2,
           "due_date": null,
@@ -39,7 +39,7 @@
         },
         {
           "id": "ch04-understanding-ownership",
-          "title": "Complete the ownership, borrowing, and slice examples in resources/the-rust-book/ch04-understanding-ownership",
+          "title": "Chapter 4 · Ownership and borrowing",
           "status": "todo",
           "weight": 3,
           "due_date": null,
@@ -47,7 +47,7 @@
         },
         {
           "id": "ch05-using-structs",
-          "title": "Finish the structs and methods examples in resources/the-rust-book/ch05-using-structs",
+          "title": "Chapter 5 · Structs and methods",
           "status": "todo",
           "weight": 2,
           "due_date": null,
@@ -85,16 +85,16 @@
     {
       "id": "rustlings-fundamentals",
       "title": "Practice Rust with Rustlings",
-      "why": "Build fluency with the exercise workspace and its checked-in examples.",
+      "why": "Practice core concepts with short Rustlings exercises.",
       "category": "learning",
       "status": "active",
       "target_date": null,
       "created_at": "2026-11-26T12:00:00Z",
-      "updated_at": "2026-12-03T14:07:49Z",
+      "updated_at": "2026-12-03T14:11:38Z",
       "steps": [
         {
           "id": "run-rustlings",
-          "title": "Run the Rustlings workspace in resources/rustlings",
+          "title": "Set up the Rustlings workspace",
           "status": "done",
           "weight": 1,
           "due_date": null,
@@ -102,7 +102,7 @@
         },
         {
           "id": "intro-exercises",
-          "title": "Finish the starter exercises in resources/rustlings/exercises/00_intro",
+          "title": "Finish the intro exercises",
           "status": "done",
           "weight": 2,
           "due_date": null,
@@ -110,7 +110,7 @@
         },
         {
           "id": "review-solutions",
-          "title": "Work through the variables, functions, and ownership solution folders",
+          "title": "Practice variables, functions, and ownership",
           "status": "todo",
           "weight": 2,
           "due_date": null,
@@ -118,7 +118,7 @@
         },
         {
           "id": "retry-exercises",
-          "title": "Retry the included exercises without checking the solutions",
+          "title": "Retry exercises without the solutions",
           "status": "todo",
           "weight": 2,
           "due_date": null,
@@ -163,16 +163,16 @@
     {
       "id": "build-rust-cli",
       "title": "Build a small Rust command-line project",
-      "why": "Apply the book and exercise work in a useful project under projects/.",
+      "why": "Apply the learning by shipping a useful command-line tool.",
       "category": "project",
       "status": "active",
       "target_date": null,
       "created_at": "2026-11-30T12:00:00Z",
-      "updated_at": "2026-12-03T14:07:49Z",
+      "updated_at": "2026-12-03T14:11:38Z",
       "steps": [
         {
           "id": "choose-cli-idea",
-          "title": "Choose a small command-line tool that would be useful day to day",
+          "title": "Choose a useful CLI idea",
           "status": "todo",
           "weight": 1,
           "due_date": null,
@@ -180,7 +180,7 @@
         },
         {
           "id": "build-first-command",
-          "title": "Create a Cargo package in projects/ and implement its first command",
+          "title": "Build the first command",
           "status": "todo",
           "weight": 2,
           "due_date": null,
@@ -188,7 +188,7 @@
         },
         {
           "id": "tests-and-docs",
-          "title": "Add tests and write short usage instructions",
+          "title": "Add tests and usage instructions",
           "status": "todo",
           "weight": 2,
           "due_date": null,
