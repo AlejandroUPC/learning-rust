@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "repository": "AlejandroUPC/learning-rust",
+  "updated_at": "2026-12-03T13:55:18Z",
+  "goals": [
+    {
+      "id": "rust-book-chapters-1-5",
+      "title": "Work through the first five chapters of The Rust Programming Language",
+      "why": "Build Rust foundations by completing the book chapters and their checked-in examples.",
+      "category": "learning",
+      "status": "active",
+      "target_date": null,
+      "created_at": "2026-12-03T13:55:18Z",
+      "updated_at": "2026-12-03T13:55:18Z",
+      "steps": [
+        {
+          "id": "ch01-getting-started",
+          "title": "Run the hello-world and Cargo examples in resources/the-rust-book/ch01-getting-started",
+          "status": "todo",
+          "weight": 1,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch02-guessing-game",
+          "title": "Build and run the guessing-game project in resources/the-rust-book/ch02-guessing-game",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch03-common-concepts",
+          "title": "Work through variables, functions, control flow, and common types in resources/the-rust-book/ch03-common-concepts",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch04-understanding-ownership",
+          "title": "Complete the ownership, borrowing, and slice examples in resources/the-rust-book/ch04-understanding-ownership",
+          "status": "todo",
+          "weight": 3,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch05-using-structs",
+          "title": "Finish the structs and methods examples in resources/the-rust-book/ch05-using-structs",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        }
+      ],
+      "activity": []
+    }
+  ]
+}
