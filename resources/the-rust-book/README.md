@@ -10,7 +10,7 @@ The official introductory book for learning Rust, covering language fundamentals
 - [x] [Chapter 2 — Programming a Guessing Game](ch02-guessing-game/README.md)
 - [x] [Chapter 3 — Common Programming Concepts](ch03-common-concepts/README.md)
 - [x] [Chapter 4 — Understanding Ownership](ch04-understanding-ownership/README.md)
-- [ ] [Chapter 5 — Using Structs to Structure Related Data](ch05-using-structs/README.md)
+- [x] [Chapter 5 — Using Structs to Structure Related Data](ch05-using-structs/README.md)
 - [ ] [Chapter 6 — Enums and Pattern Matching](ch06-enums-and-pattern-matching/README.md)
 - [ ] [Chapter 7 — Packages, Crates, and Modules](ch07-packages-crates-modules/README.md)
 - [ ] [Chapter 8 — Common Collections](ch08-common-collections/README.md)

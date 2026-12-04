@@ -2,6 +2,9 @@
 /target/
 **/target/
 
+# The 100 Exercises companion clone is independently versioned.
+/resources/100-exercises/course/
+
 # Editor and operating system files
 .DS_Store
 *.swp

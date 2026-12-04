@@ -1,6 +1,6 @@
 DON'T EDIT THIS FILE!
 
-enums1
+enums3
 
 intro1
 intro2
@@ -28,3 +28,5 @@ primitive_types6
 structs1
 structs2
 structs3
+enums1
+enums2

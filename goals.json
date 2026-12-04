@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "AlejandroUPC/learning-rust",
-  "updated_at": "2026-12-03T14:11:38Z",
+  "updated_at": "2026-12-04T04:51:18Z",
   "goals": [
     {
       "id": "rust-book-chapters-1-5",
@@ -11,7 +11,7 @@
       "status": "active",
       "target_date": null,
       "created_at": "2026-11-25T12:00:00Z",
-      "updated_at": "2026-12-03T14:11:38Z",
+      "updated_at": "2026-12-04T04:51:18Z",
       "steps": [
         {
           "id": "ch01-getting-started",
@@ -24,34 +24,34 @@
         {
           "id": "ch02-guessing-game",
           "title": "Chapter 2 · Guessing game",
-          "status": "todo",
+          "status": "done",
           "weight": 2,
           "due_date": null,
-          "completed_at": null
+          "completed_at": "2026-12-04T04:51:18Z"
         },
         {
           "id": "ch03-common-concepts",
           "title": "Chapter 3 · Common concepts",
-          "status": "todo",
+          "status": "done",
           "weight": 2,
           "due_date": null,
-          "completed_at": null
+          "completed_at": "2026-12-04T04:51:18Z"
         },
         {
           "id": "ch04-understanding-ownership",
           "title": "Chapter 4 · Ownership and borrowing",
-          "status": "todo",
+          "status": "done",
           "weight": 3,
           "due_date": null,
-          "completed_at": null
+          "completed_at": "2026-12-04T04:51:18Z"
         },
         {
           "id": "ch05-using-structs",
           "title": "Chapter 5 · Structs and methods",
-          "status": "todo",
+          "status": "done",
           "weight": 2,
           "due_date": null,
-          "completed_at": null
+          "completed_at": "2026-12-04T04:51:18Z"
         }
       ],
       "activity": [
@@ -90,7 +90,7 @@
       "status": "active",
       "target_date": null,
       "created_at": "2026-11-26T12:00:00Z",
-      "updated_at": "2026-12-03T14:11:38Z",
+      "updated_at": "2026-12-04T04:51:18Z",
       "steps": [
         {
           "id": "run-rustlings",
@@ -107,6 +107,14 @@
           "weight": 2,
           "due_date": null,
           "completed_at": "2026-12-01T12:00:00Z"
+        },
+        {
+          "id": "enum-pattern-matching",
+          "title": "Complete the enum pattern-matching exercises",
+          "status": "done",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": "2026-12-04T04:51:18Z"
         },
         {
           "id": "review-solutions",
@@ -157,6 +165,13 @@
           "date": "2026-12-03",
           "kind": "progress",
           "note": "[DEMO] Revisited the intro exercises and wrote down one useful Rust concept."
+        },
+        {
+          "id": "rustlings-enums-complete",
+          "date": "2026-12-04",
+          "kind": "step_completed",
+          "note": "Completed the enum pattern-matching exercises, including matching tuple and named-field payloads.",
+          "step_id": "enum-pattern-matching"
         }
       ]
     },
