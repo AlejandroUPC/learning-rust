@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "repository": "AlejandroUPC/learning-rust",
-  "updated_at": "2026-12-04T04:51:18Z",
+  "updated_at": "2026-12-04T05:05:22Z",
   "goals": [
     {
-      "id": "rust-book-chapters-1-5",
-      "title": "Work through the first five chapters of The Rust Programming Language",
+      "id": "rust-book-all-chapters",
+      "title": "Work through The Rust Programming Language",
       "why": "Build Rust foundations with the book and its checked-in examples.",
       "category": "learning",
       "status": "active",
       "target_date": null,
       "created_at": "2026-11-25T12:00:00Z",
-      "updated_at": "2026-12-04T04:51:18Z",
+      "updated_at": "2026-12-04T05:05:22Z",
       "steps": [
         {
           "id": "ch01-getting-started",
@@ -52,6 +52,134 @@
           "weight": 2,
           "due_date": null,
           "completed_at": "2026-12-04T04:51:18Z"
+        },
+        {
+          "id": "ch06-enums-and-pattern-matching",
+          "title": "Chapter 6 · Enums and pattern matching",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch07-packages-crates-modules",
+          "title": "Chapter 7 · Packages, crates, and modules",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch08-common-collections",
+          "title": "Chapter 8 · Common collections",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch09-error-handling",
+          "title": "Chapter 9 · Error handling",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch10-generic-types-traits-lifetimes",
+          "title": "Chapter 10 · Generic types, traits, and lifetimes",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch11-writing-automated-tests",
+          "title": "Chapter 11 · Writing automated tests",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch12-io-project",
+          "title": "Chapter 12 · An I/O project: building a command line program",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch13-iterators-and-closures",
+          "title": "Chapter 13 · Functional language features: iterators and closures",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch14-more-about-cargo",
+          "title": "Chapter 14 · More about Cargo and crates.io",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch15-smart-pointers",
+          "title": "Chapter 15 · Smart pointers",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch16-fearless-concurrency",
+          "title": "Chapter 16 · Fearless concurrency",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch17-async-programming",
+          "title": "Chapter 17 · Fundamentals of asynchronous programming",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch18-object-oriented-programming",
+          "title": "Chapter 18 · Object oriented programming features",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch19-patterns-and-matching",
+          "title": "Chapter 19 · Patterns and matching",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch20-advanced-features",
+          "title": "Chapter 20 · Advanced features",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
+        },
+        {
+          "id": "ch21-web-server-project",
+          "title": "Chapter 21 · Final project: building a multithreaded web server",
+          "status": "todo",
+          "weight": 2,
+          "due_date": null,
+          "completed_at": null
         }
       ],
       "activity": [
